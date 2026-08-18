@@ -1,4 +1,4 @@
-# 🎬 SONY LIV HOME PAGE
+# 🎬 TRAVEL - TIME HOME PAGE 
 
 A responsive **Sony LIV Home Page UI** created using **HTML5 and CSS3**.
 
